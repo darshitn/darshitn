@@ -28,15 +28,15 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/darshitn/lan-chess">LAN Chess ↗</a></h4>
-      <p>Multiplayer chess platform over local networks enabling players to connect and play without an internet connection, featuring move analysis.</p>
-      <sub><code>TypeScript</code> • <code>React</code> • <code>WebSockets</code> • <code>Stockfish</code></sub>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/darshitn/kestrel-multi-agent-research-assistant">Kestrel Multi-Agent Assistant ↗</a></h4>
+      <p>Grounded 4-agent RAG research assistant with ChromaDB, claim verification, LangSmith tracing, and 81.1% measured retrieval recall.</p>
+      <sub><code>Python</code> • <code>ChromaDB</code> • <code>Gemini</code> • <code>LangSmith</code> • <code>Streamlit</code></sub>
     </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/darshitn/jarvis-dashboard">V.E.G.A. AI Dashboard ↗</a></h4>
-      <p>Local-first, global-hotkey desktop AI assistant and system monitor built with Electron, React, FastAPI, and local AI model integration.</p>
-      <sub><code>Electron</code> • <code>React</code> • <code>FastAPI</code> • <code>Local AI</code></sub>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/darshitn/modak-mahal-festival-rush">Modak Mahal: Festival Rush ↗</a></h4>
+      <p>Festive 2D business-management game built for Ganesh Chaturthi Game Design Contest, featuring staff automation and touch controls.</p>
+      <sub><code>Phaser 3</code> • <code>TypeScript</code> • <code>Vite</code> • <a href="https://darshitn.github.io/modak-mahal-festival-rush/">Play Live 🎮</a></sub>
     </td>
   </tr>
 </table>
@@ -47,12 +47,13 @@
 
 ### Selected projects
 
-| Project | Description | Stack | Source |
+| Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Kestrel Multi-Agent Assistant** | Grounded multi-agent RAG pipeline with claim verification, citations, neighbor windowing, and LangSmith tracing. | `Python`, `ChromaDB`, `Gemini`, `LangSmith` | [Repository ↗](https://github.com/darshitn/kestrel-multi-agent-research-assistant) |
+| **Modak Mahal: Festival Rush** | Overhead 2D restaurant-management game with economic loop, staff hiring, and mobile touch controls. | `Phaser 3`, `TypeScript`, `Vite`, `Vitest` | [Repository ↗](https://github.com/darshitn/modak-mahal-festival-rush) &nbsp;•&nbsp; [Play Live ↗](https://darshitn.github.io/modak-mahal-festival-rush/) |
+| **RecoverAI (Razorpay)** | Rule-governed failed payment recovery engine with deterministic cooldown/stopping policies and 41.94% waste reduction. | `Python`, `Flask`, `Razorpay API`, `Streamlit` | [Repository ↗](https://github.com/darshitn/recoverai-razorpay) |
 | **LAN Chess Platform** | Low-latency local multiplayer chess game featuring real-time socket communication and move validation. | `TypeScript`, `Sockets`, `Stockfish`, `React` | [Repository ↗](https://github.com/darshitn/lan-chess) |
-| **V.E.G.A. Desktop AI** | Local-first desktop AI assistant and system telemetry monitor with global hotkeys. | `Electron`, `React`, `FastAPI`, `Local AI` | [Repository ↗](https://github.com/darshitn/jarvis-dashboard) |
-| **MindfulFlow** | Minimalist Pomodoro timer designed for deep focus and wellness, featuring fluid motion and clean UI. | `React`, `JavaScript`, `Framer Motion`, `Tailwind` | [Repository ↗](https://github.com/darshitn/MindfulFlow-Project) |
-| **Developer Portfolio** | Personal engineering portfolio showcasing projects, technical skills, and systems journey. | `TypeScript`, `React`, `Tailwind CSS`, `Vite` | [Repository ↗](https://github.com/darshitn/darshit-portfolio) |
+| **Developer Portfolio** | Personal engineering portfolio showcasing projects, technical skills, and systems journey. | `TypeScript`, `React`, `Tailwind CSS`, `Vite` | [Repository ↗](https://github.com/darshitn/darshit-portfolio) &nbsp;•&nbsp; [Live Demo ↗](https://darshit-portfolio-one.vercel.app/) |
 
 <br>
 
@@ -61,9 +62,9 @@
 ### Tech stack
 
 - **Languages:** Python · C++ · TypeScript · JavaScript
-- **Frameworks & Libraries:** FastAPI · React · Tailwind CSS · Electron
-- **Backend & Infrastructure:** PostgreSQL · Docker · Git · Webhooks · REST APIs
-- **AI & Systems:** LLM APIs · Local AI Tooling · Embeddings · Vector Search
+- **Frameworks & Libraries:** React · Tailwind CSS · Phaser 3 · FastAPI · Electron
+- **Backend & Infrastructure:** PostgreSQL · Docker · Git · Webhooks · REST APIs · ChromaDB
+- **AI & Systems:** Multi-Agent RAG · LangSmith Tracing · Embeddings · Vector Search · Local AI Tooling
 
 <br>
 
@@ -71,9 +72,9 @@
 
 ### Focus & Engineering Interests
 
-- **Resilient Backend Systems** — Designing reliable API architectures, event-driven webhooks, and deterministic error handling.
-- **Practical AI Applications** — Building local-first tools and agent workflows that do real work beyond simple prompt wrappers.
-- **Shipping Real Software** — Moving fast from prototype to working deployment, participating in hackathons, and prioritizing running code over certificates.
+- **Resilient Backend & AI Systems** — Designing reliable API architectures, event-driven webhooks, deterministic error recovery, and grounded multi-agent RAG pipelines with observable tracing.
+- **Interactive & Real-Time Software** — Building low-latency local multiplayer platforms, 2D simulation games with complete economic loops, and responsive desktop tooling.
+- **Shipping Real Software** — Moving fast from prototype to production deployment, benchmarking against empirical metrics, and prioritizing verified, testable code over certificates.
 
 <br>
 
