@@ -1,87 +1,32 @@
-<div align="center">
+# Hi, I'm N Darshit
 
-<!-- Hero Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="N Darshit — Personal Engineering Portfolio" src="assets/hero-dark.svg" width="100%">
-</picture>
+I'm a B.Tech Computer Science student in Bengaluru, India. I build desktop and web apps with a focus on local-first tools, real-time features, and AI that gives people a way to check its work.
 
-<br><br>
+[Portfolio](https://darshit-portfolio-one.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/n-darshit-63b6b7382/) · [Email](mailto:darshitn06@gmail.com)
 
-<!-- Contact & Profiles -->
-<a href="https://github.com/darshitn"><img src="assets/btn-github.svg" alt="GitHub" height="30" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/n-darshit-63b6b7382/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="30" /></a>
-&nbsp;
-<a href="https://darshit-portfolio-one.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="30" /></a>
-&nbsp;
-<a href="mailto:darshitn06@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="30" /></a>
+## Featured project
 
-</div>
+### LAN Chess
 
-<br>
+I built LAN Chess so two people on the same Wi-Fi can play together. One player hosts on their computer, and the other joins from a phone or laptop browser using a link or QR code. For solo play, the desktop app includes offline Stockfish, tactical puzzles, and game review.
 
----
+In November I launched the project site, refreshed the setup guide and screenshots, and added a macOS preview build alongside the Windows installer.
 
-### Currently building
+**Built with** React, TypeScript, Electron, Socket.IO, and Stockfish.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/darshitn/kestrel-multi-agent-research-assistant">Kestrel Multi-Agent Assistant ↗</a></h4>
-      <p>Grounded 4-agent RAG research assistant with ChromaDB, claim verification, LangSmith tracing, and 81.1% measured retrieval recall.</p>
-      <sub><code>Python</code> • <code>ChromaDB</code> • <code>Gemini</code> • <code>LangSmith</code> • <code>Streamlit</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/darshitn/modak-mahal-festival-rush">Modak Mahal: Festival Rush ↗</a></h4>
-      <p>Festive 2D business-management game built for Ganesh Chaturthi Game Design Contest, featuring staff automation and touch controls.</p>
-      <sub><code>Phaser 3</code> • <code>TypeScript</code> • <code>Vite</code> • <a href="https://darshitn.github.io/modak-mahal-festival-rush/">Play Live 🎮</a></sub>
-    </td>
-  </tr>
-</table>
+[Source and setup](https://github.com/darshitn/lan-chess) · [Project site](https://lan-chess-five.vercel.app/) · [Windows release](https://github.com/darshitn/lan-chess/releases/tag/v1.2.4)
 
-<br>
+## Recent work
 
----
+- **VegaDesk** brings voice controls, system monitoring, and local AI to a Windows desktop assistant. Recent work improved the desktop interface and voice controls and prepared the beta release workflow. [Repository](https://github.com/darshitn/VegaDesk)
+- **SpendStory** helps students track expenses and compare spending with their budgets. The demo includes a year of fictional transactions, and the app sends uncertain category suggestions to a review queue. [Repository](https://github.com/darshitn/SpendStory)
+- **ServiceArea Planner** helps field-service teams schedule visits by area, assign technicians, and track completion. I added support for joining a team by pasting an invitation link and updated the walkthrough. [Repository](https://github.com/darshitn/servicearea-planner)
+- **NextStep** helps students fit data structures and algorithms practice into the time they have. Interactive exercises ask students to predict what happens next, and saved attempts help guide later practice. [Repository](https://github.com/darshitn/NextStep)
 
-### Selected projects
+## More projects
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Kestrel Multi-Agent Assistant** | Grounded multi-agent RAG pipeline with claim verification, citations, neighbor windowing, and LangSmith tracing. | `Python`, `ChromaDB`, `Gemini`, `LangSmith` | [Repository ↗](https://github.com/darshitn/kestrel-multi-agent-research-assistant) |
-| **Modak Mahal: Festival Rush** | Overhead 2D restaurant-management game with economic loop, staff hiring, and mobile touch controls. | `Phaser 3`, `TypeScript`, `Vite`, `Vitest` | [Repository ↗](https://github.com/darshitn/modak-mahal-festival-rush) &nbsp;•&nbsp; [Play Live ↗](https://darshitn.github.io/modak-mahal-festival-rush/) |
-| **RecoverAI (Razorpay)** | Rule-governed failed payment recovery engine with deterministic cooldown/stopping policies and 41.94% waste reduction. | `Python`, `Flask`, `Razorpay API`, `Streamlit` | [Repository ↗](https://github.com/darshitn/recoverai-razorpay) |
-| **LAN Chess Platform** | Low-latency local multiplayer chess game featuring real-time socket communication and move validation. | `TypeScript`, `Sockets`, `Stockfish`, `React` | [Repository ↗](https://github.com/darshitn/lan-chess) |
-| **Developer Portfolio** | Personal engineering portfolio showcasing projects, technical skills, and systems journey. | `TypeScript`, `React`, `Tailwind CSS`, `Vite` | [Repository ↗](https://github.com/darshitn/darshit-portfolio) &nbsp;•&nbsp; [Live Demo ↗](https://darshit-portfolio-one.vercel.app/) |
+- **Kestrel** is a research assistant that retrieves passages from project documentation, checks claims against the retrieved text, and cites its sources. [Repository](https://github.com/darshitn/kestrel-multi-agent-research-assistant)
+- **RecoverAI** explores how to handle failed payments in Razorpay Test Mode, with explicit retry and escalation rules and an audit trail for each decision. [Repository](https://github.com/darshitn/recoverai-razorpay)
+- **Modak Mahal** is a Ganesh Chaturthi game where players prepare modaks, serve visitors, and upgrade their shop. [Repository](https://github.com/darshitn/modak-mahal-festival-rush) · [Play in your browser](https://darshitn.github.io/modak-mahal-festival-rush/)
 
-<br>
-
----
-
-### Tech stack
-
-- **Languages:** Python · C++ · TypeScript · JavaScript
-- **Frameworks & Libraries:** React · Tailwind CSS · Phaser 3 · FastAPI · Electron
-- **Backend & Infrastructure:** PostgreSQL · Docker · Git · Webhooks · REST APIs · ChromaDB
-- **AI & Systems:** Multi-Agent RAG · LangSmith Tracing · Embeddings · Vector Search · Local AI Tooling
-
-<br>
-
----
-
-### Focus & Engineering Interests
-
-- **Resilient Backend & AI Systems** — Designing reliable API architectures, event-driven webhooks, deterministic error recovery, and grounded multi-agent RAG pipelines with observable tracing.
-- **Interactive & Real-Time Software** — Building low-latency local multiplayer platforms, 2D simulation games with complete economic loops, and responsive desktop tooling.
-- **Shipping Real Software** — Moving fast from prototype to production deployment, benchmarking against empirical metrics, and prioritizing verified, testable code over certificates.
-
-<br>
-
----
-
-<div align="center">
-  <sub><b>N Darshit</b> • 2nd-year B.Tech CSE • Bengaluru, India</sub>
-  <br>
-  <sub><a href="https://github.com/darshitn">GitHub</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/n-darshit-63b6b7382/">LinkedIn</a> &nbsp;•&nbsp; <a href="https://darshit-portfolio-one.vercel.app/">Portfolio</a> &nbsp;•&nbsp; <a href="mailto:darshitn06@gmail.com">darshitn06@gmail.com</a></sub>
-</div>
+I work mostly with **TypeScript, React, and Python**. I'm open to collaborating on desktop apps, developer tools, and projects that make learning easier.
