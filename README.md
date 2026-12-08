@@ -1,4 +1,4 @@
-# Hi, I'm N Darshit
+# Hi, I'm Darshit
 
 I'm a B.Tech Computer Science student in Bengaluru, India. I build desktop and web apps with a focus on local-first tools, real-time features, and AI that gives people a way to check its work.
 
